@@ -1,0 +1,113 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<title>DITO MURRI</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<!-- NAVBAR -->
+<nav class="navbar">
+  <div class="nav-container">
+    <div class="nav-logo">
+      <img src="logo.png" alt="Logo DITO">
+      <span> PT. DITO MURRI</span>
+    </div>
+
+    <ul class="nav-menu">
+      <li><a href="#beranda">Beranda</a></li>
+      <li><a href="#tentang">Tentang</a></li>
+      <li><a href="#produk">Produk</a></li>
+      <li><a href="#kontak">Kontak</a></li>
+    </ul>
+  </div>
+</nav>
+
+<!-- BERANDA-->
+<header id="beranda" class="hero">
+  <div class="slider">
+    <div class="slide active">Selamat Datang di Website Kami</div>
+    <div class="slide">Selamat Datang di Website Kami</div>
+    <div class="slide"></div>
+  </div>
+
+  <img src="" class="hero-logo">
+  <h1> Jual Handphone </h1>
+  <p>Teknologi Cerdas untuk Masa Depan</p>
+</header>
+
+<!-- TENTANG -->
+<section id="tentang">
+  <h2>Tentang Kami</h2>
+  <p>
+    DITO MURRI adalah perusahaan teknologi yang bergerak
+    di bidang pengembangan dan produksi handphone modern.
+    Kami berkomitmen menghadirkan smartphone berkualitas tinggi
+    dengan desain elegan dan performa maksimal.
+  </p>
+  <p>
+    Dengan dukungan tim profesional dan teknologi terkini,
+    DITO MURRI terus berinovasi untuk memenuhi kebutuhan
+    masyarakat di era digital.
+  </p>
+</section>
+
+<section id="produk">
+  <h2>Produk Kami</h2>
+
+  <!-- FILTER -->
+  <div class="filter-buttons">
+    <button onclick="filterProduct('all')">Semua</button>
+    <button onclick="filterProduct('samsung')">Samsung</button>
+    <button onclick="filterProduct('xiaomi')">Xiaomi</button>
+    <button onclick="filterProduct('oppo')">OPPO</button>
+  </div>
+
+  <div class="product-list">
+
+    <div class="product-card samsung">
+      <img src="alpha.jpg" alt="Samsung">
+      <h3>Samsung</h3>
+      <p><strong> </strong>  </p>
+      <p>Smartphone flagship dengan kamera profesional dan performa tinggi.</p>
+      <a href="samsung.html" class="detail-btn">Lihat Detail</a>
+    </div>
+
+    <div class="product-card xiaomi">
+      <img src="neo.jpg" alt="Xiaomi">
+      <h3>Xiaomi</h3>
+      <p><strong> </strong>   </p>
+      <p>Desain stylish dengan fitur lengkap untuk generasi muda.</p>
+      
+      <a href="xiaomi.html" class="detail-btn">Lihat Detail</a>
+    </div>
+
+    <div class="product-card oppo">
+      <img src="lite.jpg" alt="OPPO A77s">
+      <h3>OPPO </h3>
+      <p><strong> </strong> </p>
+      <p>Handphone terjangkau, andal, dan efisien.</p>
+      
+      <a href="oppo.html" class="detail-btn">Lihat Detail</a>
+    </div>
+
+  </div>
+</section>
+
+
+<!-- KONTAK -->
+<section id="kontak">
+  <h2>Kontak Kami</h2>
+  <p>Email: dito@gmail.com</p>
+  <p>Instagram: @ditophone</p>
+    <p>WhatsApp: 081329777236</p>
+</section>
+
+<footer>
+  <p>&copy; 2026 Jual Handphone</p>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>
